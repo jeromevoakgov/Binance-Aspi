@@ -1,0 +1,36 @@
+# Dépendances de base
+python-binance>=1.0.16
+tk>=0.1.0
+requests>=2.27.1
+customtkinter>=5.1.2
+pillow>=9.4.0
+
+# Dépendances pour les graphiques et l'analyse
+matplotlib>=3.7.0
+seaborn>=0.12.2
+pandas>=1.5.3
+numpy>=1.24.1
+plotly>=5.13.0
+
+# Dépendances pour les interactions blockchain
+web3>=6.0.0
+eth-utils>=2.1.0
+solana>=0.30.2
+pycoingecko>=2.2.0
+validators>=0.20.0
+bitcoin-utils>=0.5.10
+chainside-btcpy>=0.6.5
+base58>=2.1.1
+
+# Dépendances pour la cryptographie
+cryptography>=39.0.0
+
+# Threading et concurrence
+concurrent.futures>=3.1.1
+
+# Validation et types
+typing-extensions>=4.5.0
+
+# Autres utilitaires
+mtkinter>=0.6.1
+recordclass>=0.20.0
